@@ -1,0 +1,6 @@
+interface:
+  display_name: "Repo Docs"
+  short_description: "Set up or tidy a repo's docs and AGENTS.md"
+  default_prompt: "Use $repo-docs to set up or tidy this repo's docs."
+policy:
+  allow_implicit_invocation: false
